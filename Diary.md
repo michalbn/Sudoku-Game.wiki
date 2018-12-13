@@ -1,4 +1,4 @@
-### In this page we will include all of our project meeting and working time
+### In this page i will include all of our project meeting and working time
 ***
 
 
