@@ -29,9 +29,9 @@ bootstrap והוספת חבילת visual code יצירת הפרויקט בסבי
 #### 12/01/19
 ( 10 הגעתי לשיעור) udemy לקיחת מדריך ללימוד אנגולר ב
 #### 26/01/19
-( 11 הגעתי לשיעור) udemy לקיחת מדריך ללימוד אנגולר ב
-לא נכון path ל "page-not-found" ויצירת . routing יצירת
-"status-friends" "watch-friends" ל html+css יצירת
+* ( 11 הגעתי לשיעור) udemy לקיחת מדריך ללימוד אנגולר ב
+* לא תקין path ל "page-not-found" ויצירת . routing יצירת
+* "status-friends" "watch-friends" ל html+css יצירת
 #### 12/02/19
 firebase קישור הפרויקט ל
 #### 13/02/19
