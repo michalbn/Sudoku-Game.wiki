@@ -11,15 +11,16 @@
 #### 21/12/18
 ( 5 הגעתי לשיעור) udemy לקיחת מדריך ללימוד אנגולר ב
 #### 28/12/18
-
+bootstrap והוספת חבילת visual code יצירת הפרויקט בסביבת עבודה
 #### 29/12/18
-
+יצירת קומפוננטות לפרויקט
 #### 02/01/19
-
+"welcome-page" , "new-user-page" ל html+css יצירת
 #### 04/01/19
-
+"home - page" ל html+css יצירת
 #### 05/01/19
-
+friend page" , "sudoku competition game" , "sudoku classic game" ל html+css יצירת
+"setting-page" "grade-page" , "single-game" , "friends-game-page"
 #### 06/01/19
 
 #### 08/01/19
